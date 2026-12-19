@@ -54,12 +54,7 @@ manager).'' [[https://www.gnu.org/software/emacs/manual/html_node/elisp/Font-and
   (add-to-list 'initial-frame-alist '(fullscreen . maximized))
 #+end_src
 
-*** modeline
-#+begin_src elisp
-  (use-package simple-modeline
-  :ensure t
-  :hook (after-init . simple-modeline-mode))
-#+end_src
+
 *** themes
 #+begin_src elisp
   (use-package nimbus-theme
